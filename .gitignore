@@ -11,3 +11,11 @@ Gemfile.lock
 # Ingore files created by npm
 node_modules
 package-lock.json
+
+# Local Ruby gems for previewing the site
+vendor/
+.bundle/
+
+# macOS and LaTeX clutter
+.DS_Store
+files/.texpadtmp/

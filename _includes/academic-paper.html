@@ -1,14 +1,17 @@
 {% assign paper = include.paper %}
 <article class="paper">
   <h3>{% if paper.pdf %}<a href="{{ paper.pdf | relative_url }}">{{ paper.title }}</a>{% else %}{{ paper.title }}{% endif %}</h3>
-  {% if paper.authors %}
-  <p class="paper-authors">with {% for author in paper.authors %}{% unless forloop.first %}{% if forloop.last %} and {% else %}, {% endif %}{% endunless %}{% if author.url %}<a href="{{ author.url }}">{{ author.name }}</a>{% else %}{{ author.name }}{% endif %}{% endfor %}</p>
+  {% if paper.authors or paper.publication %}
+  <p class="paper-meta">
+    {% if paper.authors %}<span class="paper-authors">with {% for author in paper.authors %}{% unless forloop.first %}{% if forloop.last %} and {% else %}, {% endif %}{% endunless %}{% if author.url %}<a href="{{ author.url }}">{{ author.name }}</a>{% else %}{{ author.name }}{% endif %}{% endfor %}</span>{% endif %}
+    {% if paper.publication %}<span class="paper-publication">{{ paper.publication }}</span>{% endif %}
+  </p>
   {% endif %}
-  {% if paper.publication %}<p class="paper-publication">{{ paper.publication }}</p>{% endif %}
   {% if paper.status %}<p class="paper-status">{{ paper.status }}</p>{% endif %}
-  {% if paper.version_date or paper.resources or paper.abstract %}
+  {% if paper.pdf or paper.version_date or paper.resources or paper.abstract %}
   <div class="paper-resources" aria-label="Resources for {{ paper.title | escape }}">
     {% if paper.version_date %}<time class="paper-date" datetime="{{ paper.version_date }}">{{ paper.version_date | date: "%B %Y" }}</time>{% endif %}
+    {% if paper.pdf %}<a href="{{ paper.pdf | relative_url }}">PDF</a>{% endif %}
     {% for resource in paper.resources %}<a href="{% if resource.url contains '://' %}{{ resource.url }}{% else %}{{ resource.url | relative_url }}{% endif %}">{{ resource.label }}</a>{% endfor %}
     {% if paper.abstract %}<button class="abstract-toggle" type="button" aria-expanded="false" aria-controls="abstract-{{ paper.title | slugify }}" hidden>Abstract</button>{% endif %}
   </div>

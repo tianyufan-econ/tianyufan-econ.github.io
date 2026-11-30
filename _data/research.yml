@@ -8,8 +8,10 @@
           url: https://mipeters.weebly.com
         - name: Fabrizio Zilibotti
           url: https://campuspress.yale.edu/zilibotti/
-      publication: "<em>Econometrica</em>, 2023, 91(4): 1457–1494"
+      publication: "<em>Econometrica</em>, 2023"
       resources:
+        - label: Journal
+          url: https://doi.org/10.3982/ECTA20964
         - label: Corrigendum
           url: /files/FPZ_Corrigendum.pdf
         - label: Working paper version
