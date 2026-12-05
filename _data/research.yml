@@ -31,6 +31,25 @@
 - id: working-papers
   title: Working Papers
   papers:
+    - title: "A Theory of Partial Automation: Will Jobs be Commoditized or Winner-Take-All?"
+      pdf: /files/FR_Partial_Automation.pdf
+      version_date: "2026-12-05"
+      authors:
+        - name: Pascual Restrepo
+          url: https://campuspress.yale.edu/pascualrestrepo/
+      resources:
+        - label: Website
+          url: https://partialautomation.org
+        - label: Data
+          url: https://partialautomation.org/data.html
+      abstract: >-
+        AI can automate some components of a job but not all, leaving workers to decide what to delegate.
+        We develop a theory of partial automation. Who wins depends not on how much of a job is automated
+        but on which components are. Automating core components, where the return to job-specific skill is
+        steepest, brings commoditization, as wages compress and top incumbents lose. Automating peripheral
+        components brings winner-takes-all, as wages disperse and top incumbents gain. Using large language
+        models to measure the coreness and automation exposure of O*NET tasks, we find support for the
+        theory in 1980–2020 and forecast AI's effects.
     - title: Measuring Geopolitical Alignment and Economic Growth
       pdf: /files/FAN_Tianyu_Geopolitical_Growth.pdf
       version_date: "2026-10-28"
@@ -90,15 +109,6 @@
         preserves granular substitution patterns. We show that both automation and artificial intelligence
         cluster in skill-adjacent occupations, constraining employment adjustment and amplifying wage effects:
         20–50% of labor demand shocks pass through to wages, while mobility recovers only 20% of wage losses.
-
-    - title: "A Theory of Partial Automation: Will Jobs Be Commoditized or Winner-Take-All?"
-      status: Draft coming soon
-      authors:
-        - name: Pascual Restrepo
-          url: https://campuspress.yale.edu/pascualrestrepo/
-      resources:
-        - label: Slides
-          url: /files/slides_partial_automation.pdf
 
 - id: research-in-progress
   title: Research in Progress
