@@ -38,6 +38,8 @@
         - name: Pascual Restrepo
           url: https://campuspress.yale.edu/pascualrestrepo/
       resources:
+        - label: NBER
+          url: https://www.nber.org/papers/w36136
         - label: Website
           url: https://partialautomation.org
         - label: Data
