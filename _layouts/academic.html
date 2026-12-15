@@ -57,5 +57,9 @@
         <footer class="academic-footer">&copy; {{ site.time | date: '%Y' }} Tianyu Fan</footer>
       </main>
     </div>
+    {% if jekyll.environment == 'production' %}
+    <!-- Cloudflare Web Analytics -->
+    <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "6448943efcef40149209d47671a834e1"}'></script>
+    {% endif %}
   </body>
 </html>
