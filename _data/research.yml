@@ -77,7 +77,7 @@
           url: https://marginalrevolution.com/marginalrevolution/2025/11/the-geopolitical-determinants-of-economic-growth-1960-2019.html
     - title: Geopolitical Barriers to Globalization
       pdf: /files/FWX_Geopolitical_Barriers.pdf
-      version_date: "2026-04-26"
+      version_date: "2026-12-15"
       authors:
         - name: Mai Wo
           url: https://sites.google.com/view/maiwo/
@@ -89,12 +89,12 @@
       abstract: >-
         We show that since the mid-1990s, the trade-promoting effects of tariff liberalization have been
         increasingly offset by deteriorating geopolitical alignment, slowing trade globalization after 2007.
-        To quantify this barrier, we use large language models to compile 833,485 geopolitical events across
-        193 countries, 1950–2024, and construct a bilateral geopolitical alignment score. Using local projections,
-        we estimate that a one-standard-deviation permanent improvement in alignment raises bilateral
-        trade by 22 percent in the long run. In an Armington framework, tariff reductions raised 2021 global
-        trade by about 7.5 percent, while geopolitical deterioration reduced it by about 5.3 percent, with
-        uneven welfare effects.
+        We use large language models to compile 833,480 geopolitical events across 193 countries, 1950–2024,
+        and construct a bilateral geopolitical alignment score. Using local projections, we estimate that a
+        one-standard-deviation permanent improvement in alignment is followed by 22 percent higher bilateral
+        trade in the long run. In a quantitative trade model, tariff reductions raised 2021 global trade by
+        about 7.5 percent, while geopolitical deterioration reduced it by about 5.2 percent, with uneven
+        welfare effects.
     - title: The Labor Market Incidence of New Technologies
       pdf: /files/FAN_Technology_Incidence.pdf
       version_date: "2025-12-13"
