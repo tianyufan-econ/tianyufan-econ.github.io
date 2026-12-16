@@ -16,12 +16,14 @@ The Global Geopolitical Events (GGE) Database measures bilateral geopolitical al
 
 ## Available data
 
-The current release contains bilateral geopolitical alignment scores for all 18,528 country pairs over 1950–2024, a panel of 1,389,600 country-pair-year observations. The scores draw on an underlying database of 833,485 political events.
+The December 2026 release reports overall alignment and separate scores for four groups of events, following *Geopolitical Barriers to Globalization*. The groups cover economic relations (A), diplomatic and political relations (B), security, legal, territorial and movement issues (CD), and multilateral governance and other events (EF).
 
-- [Download alignment scores and documentation](https://github.com/tianyufan-econ/global-geopolitics#this-release)
-- [View the GitHub repository](https://github.com/tianyufan-econ/global-geopolitics)
+- [Download overall and type-specific alignment scores and event counts (ZIP, 39 MB)](https://github.com/tianyufan-econ/global-geopolitics/raw/refs/heads/main/Geopolitical_Scores/dyad_geopolitical_scores_by_type.zip)
+- [Download aggregate static, dynamic, and moving-average scores (ZIP, 28 MB)](https://github.com/tianyufan-econ/global-geopolitics/raw/refs/heads/main/Geopolitical_Scores/dyad_geopolitical_scores.zip)
+- [Read the codebook](https://github.com/tianyufan-econ/global-geopolitics/blob/main/Geopolitical_Scores/codebook.md)
+- [View the GitHub repository](https://github.com/tianyufan-econ/global-geopolitics#this-release)
 
-<p class="release-note">Version 1.0, June 2026. Alignment scores are available as a compressed CSV. Complete event-level records are forthcoming.</p>
+<p class="release-note">Both downloads use the same 833,480 events and cover 1,389,600 country-pair years (version 1.1). Each score uses the event history of its own group. Complete event-level records are forthcoming.</p>
 
 ## Citation and related research
 
